@@ -1,0 +1,18 @@
+<div class = "level-calculator">
+  <h2>等級計算機</h2>
+
+  <p>等級: {{lev}}</p>
+  <button (click)="levUp()">升級</button>
+  <button (click)="levelDown()">降級</button>
+  <p>攻擊力:{{att}}</p>
+  <p>防禦力:{{def}}</p>
+
+
+  <div class="modify-level">
+    <!-- 雙向繫結 -->
+    <input type="number" [(ngModel)]="inputData" min = 1>
+    <button (click)="updateLevel()">修改等級</button>
+    <button (click)="reset()">重置</button>
+  </div>
+
+</div>

@@ -1,0 +1,13 @@
+<label>使用者名稱:</label>
+<input [(ngModel)]="userName">
+<br>
+<label>使用者Email:</label>
+<input [(ngModel)]="userEmail">
+<br>
+<label>使用者地址:</label>
+<input [(ngModel)]="userAddress">
+<hr>
+<!-- <app-second [userName2]="userName" [userEmail2]="userEmail" [userAddress2]="userAddress"></app-second> -->
+<app-second (outputEmit)="test($event)"></app-second>
+<!-- $event 用來代表 output 出來的內容 -->
+<!-- 寫法固定不可自己取名 -->

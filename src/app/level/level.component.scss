@@ -1,0 +1,61 @@
+.level-calculator {
+  background-color: #1a1a2e; /* 深夜藍背景 */
+  color: #e0e0e0; /* 文字淡灰色 */
+  width: 300px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #0f3460, 0 0 30px #162447 inset;
+  font-family: 'Arial', sans-serif;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.level-calculator h2 {
+  color: #00f5d4; /* 亮青色標題 */
+  margin-bottom: 15px;
+}
+
+.level-calculator p {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.level-calculator button {
+  background-color: #0f3460; /* 深藍底 */
+  color: #00f5d4; /* 按鈕文字亮青色 */
+  border: 2px solid #00f5d4;
+  border-radius: 6px;
+  padding: 8px 15px;
+  margin: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s all;
+}
+
+.level-calculator button:hover {
+  background-color: #00f5d4;
+  color: #0f3460;
+  box-shadow: 0 0 10px #00f5d4, 0 0 20px #00f5d4 inset;
+  transform: scale(1.05);
+}
+
+.level-calculator .modify-level {
+  margin-top: 15px;
+}
+
+.level-calculator input[type="number"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 2px solid #00f5d4;
+  background-color: #162447;
+  color: #fff;
+  width: 80px;
+  text-align: center;
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.level-calculator input[type="number"]:focus {
+  outline: none;
+  box-shadow: 0 0 8px #00f5d4;
+}

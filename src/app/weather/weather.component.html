@@ -1,0 +1,117 @@
+<div class="bg">
+
+
+  <h2 class="weather-title">
+    <span class="sunshine">☀️</span>
+    {{ city }} 天氣預報
+    <span class="cloud">☁️</span>
+  </h2>
+
+
+<div class="button-wrapper">
+
+<!-- 縣市選擇 -->
+<div class="city-section">
+<h5 class="city-title">選擇縣市</h5>
+<div class="city-btn">
+@for(city of cityArray; track city.cityId){
+  <button (click)="chooseCity(city)" class="city-btn">
+    {{ city.cityName }}
+  </button>
+}
+</div>
+</div>
+
+<!-- 區域選擇 -->
+<div class="area-section">
+<h5 class="area-title">選擇地區</h5>
+<div class="area-btn">
+@for(area of areaArray; track area.LocationName){
+  <button (click)="chooseLocation(area)" >
+    {{ area.LocationName }}
+  </button>
+}
+</div>
+</div>
+</div>
+
+
+<div class="current-location" [class.hidden]="!chooseArea">
+  <h1>地區:{{ chooseArea }}</h1>
+</div>
+
+<!-- 顯示時間 -->
+<div class="date-selector">
+  <h5>觀測日期</h5>
+  @for (date of dateOptions; track $index;let i = $index){
+  <button
+    [class.selected]=" i === selectedDateIndex"
+    (click)="selectDate(i)">
+    {{ date }}
+  </button>
+}
+</div>
+
+
+
+
+@if(weatherArray?.length){
+
+  <div class="weather-cards">
+
+    <!-- 溫度 -->
+    <div class="temperature-card" style="grid-column: 1; grid-row: 1;">
+      <h4>溫度</h4>
+      <p>{{ temperature }} °C</p>
+    </div>
+
+    <!-- 露點溫度 -->
+    <div class="dewPoint-card" style="grid-column: 2; grid-row: 2;">
+      <h4>露點溫度</h4>
+      <p>{{ dewPoint }} °C</p>
+    </div>
+
+    <!-- 相對溼度 -->
+    <div class="relativeHumidity-card" style="grid-column: 3; grid-row: 1;">
+      <h4>相對溼度</h4>
+      <p>{{ relativeHumidity}} %</p>
+    </div>
+
+    <!-- 體感溫度 -->
+    <div class="apparentTemperature-card" style="grid-column: 2; grid-row: 1;">
+      <h4>體感溫度</h4>
+      <p>{{ apparentTemperature }} °C</p>
+    </div>
+
+    <!-- 舒適度指數 -->
+    <div class="comfortIndex-card" style="grid-column: 1; grid-row: 2;">
+      <h4>舒適度指數</h4>
+      <p>{{ comfortIndex }}</p>
+    </div>
+
+    <!-- 風速 -->
+    <div class="windSpeed-card" style="grid-column: 4; grid-row: 1;">
+      <h4>風速</h4>
+      <p>{{ windSpeed }} m/s</p>
+    </div>
+
+    <!-- 風向 -->
+    <div class="windDirection-card"  style="grid-column: 4; grid-row: 2;">
+      <h4>風向</h4>
+      <p>{{ windDirection }}</p>
+    </div>
+
+    <!-- 降雨機率 -->
+    <div class="probabilityOfPrecipitation-card"  style="grid-column: 3; grid-row: 2;">
+      <h4>降雨機率</h4>
+      <p>{{ probabilityOfPrecipitation }} %</p>
+    </div>
+
+  </div>
+}
+
+
+
+
+</div>
+

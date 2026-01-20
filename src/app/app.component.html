@@ -1,0 +1,96 @@
+
+
+<!-- <input [(ngModel)="inputData"]> -->
+<!-- <button (click)="sendData()">傳遞資料</button> -->
+<!-- <router-outlet></router-outlet> -->
+
+<!-- <app-first></app-first> -->
+
+<!-- {{ arrayData[1]}} -->
+
+<!-- track $index 這個是Angular用來處理資料修改的唯一值 -->
+<!-- @for(data of arrayData;track $index){
+<h2>{{ data }}</h2>
+} -->
+
+<!-- @for(data of userArray;track $index){
+  <div style="width: 300px;border: 2px solid #000;
+  margin-bottom: 10px;padding: 5px;">
+  <h3 style="text-align: center;">{{data.userName}}</h3>
+  <h5>擁有道具:</h5>
+  @for (prop of data.props; track $index) {
+    <ul>
+      <li>{{prop.propsName}}數量:{{prop.amout}}</li>
+    </ul>
+  }
+  </div>
+} -->
+
+
+
+<!-- Mat-Table -->   <!-- 即時搜尋 -->
+<!-- <input [(ngModel)] = "inputData" (keyup)="inputKeyup()">
+
+<div class="mat-elevation-z8">
+  <table mat-table [dataSource]="dataSource"> -->
+
+    <!-- Position Column -->
+    <!-- <ng-container matColumnDef="position">
+      <th mat-header-cell *matHeaderCellDef> No. </th>
+      <td mat-cell *matCellDef="let element"> {{element.position}} </td>
+    </ng-container> -->
+
+    <!-- Name Column -->
+    <!-- <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef> Name </th>
+      <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+    </ng-container> -->
+
+
+    <!-- Weight Column -->
+    <!-- <ng-container matColumnDef="weight">
+      <th mat-header-cell *matHeaderCellDef> Weight </th>
+      <td mat-cell *matCellDef="let element"> {{element.weight}} </td>
+    </ng-container> -->
+
+    <!--  Symbol Column -->
+    <!-- <ng-container matColumnDef="symbol">
+      <th mat-header-cell *matHeaderCellDef> Symbol </th>
+      <td mat-cell *matCellDef="let element"> {{element.symbol}} </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <mat-paginator [pageSizeOptions]="[5, 10, 20]"
+                showFirstLastButtons
+                aria-label="Select page of periodic elements">
+  </mat-paginator>
+</div> -->
+<!-- Mat-Table -->   <!-- 即時搜尋 -->
+
+
+
+<!-- Mat-Icon -->
+<!-- <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="delete"></mat-icon> -->
+
+
+<!-- datePicker 日期選擇器 -->
+  <!-- <input type = "date" [(ngModel)]="inputData">
+  <h3>使用者選擇的日期: {{inputData}}</h3> -->
+
+
+<!-- 履歷 -->
+<button routerLink="/resume" routerLinkActive="active">履歷</button>
+<!-- 等級計算器 -->
+<button routerLink="/level" routerLinkActive="active">等級計算器</button>
+<!-- BMI計算器 -->
+<button routerLink="/bmi" routerLinkActive="active">BMI計算器</button>
+  <!-- 天氣預報網頁 -->
+<button routerLink="/weather" routerLinkActive="active">Weather</button>
+  <!-- dialog -->
+<button routerLink="/dialog" routerLinkActive="active">Dialog</button>
+<!-- 導航的頁面 -->
+<router-outlet></router-outlet>
+<button (click)="showDialog()">開 Dialog</button>

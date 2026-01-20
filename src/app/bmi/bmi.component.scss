@@ -1,0 +1,67 @@
+/* 整個 BMI 計算器容器 */
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  background-color: #c99001;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  margin: 20px auto;
+  font-family: 'Arial', sans-serif;
+}
+
+/* 輸入框樣式 */
+input[type="number"] {
+  width: 100%;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #105085;
+  box-shadow: 0 0 5px rgba(16, 80, 133, 0.5);
+  outline: none;
+}
+
+/* 按鈕樣式 */
+button {
+  padding: 10px 20px;
+  margin: 10px 0;
+  background: linear-gradient(45deg, #FFD700, #FFC107); /* 金黃漸層 */
+  color: #fff;
+  border: 2px solid #FFB300; /* 深金色邊框 */
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 193, 7, 0.5); /* 懸浮金光感 */
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05); /* 放大效果 */
+  box-shadow: 0 6px 15px rgba(255, 193, 7, 0.7); /* 懸浮加強光暈 */
+}
+
+/* 結果文字 */
+p {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #333;
+  text-align: center;
+}
+
+/* 可選：BMI 計算器標題 */
+h2 {
+  margin-bottom: 15px;
+  color: #105085;
+  text-align: center;
+}

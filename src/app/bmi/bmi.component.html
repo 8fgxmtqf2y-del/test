@@ -1,0 +1,19 @@
+  <input
+    type = "number"
+    placeholder="請輸入身高(cm)"
+    [(ngModel)]="height"
+    />
+
+  <input
+    type = "number"
+    placeholder="請輸入體重(kg)"
+    [(ngModel)]="weight"
+    />
+
+  <button (click)="calculateBmi()">
+    計算BMI
+  </button>
+
+    <p>BMI : {{bmi}}</p>
+    <p>狀態 : {{bmiStatus}}</p>
+

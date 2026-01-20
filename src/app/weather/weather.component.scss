@@ -1,0 +1,605 @@
+.bg{
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgb(20, 161, 255),
+    rgb(255, 255, 255)
+  );
+  border-radius: 0 0  20px 20px;
+}
+
+.weather-title {
+text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 auto;
+  width: fit-content;
+
+  padding: 20px 35px 20px 35px;
+  color: #fffffffe;
+// : linear-gradient(to bottom,#ffffff,#ffffff36);
+  background-color: #ffffff8e;
+  backdrop-filter: blur(6px);
+
+  border: 1px solid #ffffff;
+  border-top: none;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+  text-shadow: 1px 2px 5px rgba(158, 158, 158, 0.7);
+  text-shadow: 3px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+.button-wrapper {
+  padding: 0;
+  margin:auto;
+  display: flex;
+  justify-content: center; /* 水平置中 */
+  align-items: center;     /* 垂直置中 */
+  // background-color: #287698a7;
+}
+.area-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  width: 50%;
+  height: 400px;
+}
+
+.area-title {
+  position: relative;
+  top: 0%;
+  left: 0%;
+
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  color: #ffffff;
+
+  background: rgba(255, 255, 255, 0.304);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  padding: 10px 10px;
+  margin-bottom: 40px;
+  border-radius: 13px 13px 0 0;
+  border: 1px solid #ffffff;
+  text-shadow: 2px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.area-btn{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-right: 10px;
+}
+
+.area-btn button:hover {
+  transform: translateY(-2px); /* 浮起效果 */
+  background: rgba(23, 85, 132, 0.861); /* 顏色稍微加深 */
+  color: rgb(255, 255, 255);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25), 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.area-btn button:active {
+  transform: translateY(1px); /* 按下凹陷效果 */
+  box-shadow: 0 3px 4px rgba(0,0,0,0.2), 0 1px 2px rgba(0,0,0,0.1);
+  background: rgba(116, 235, 213, 0.9); /* 顏色再加深一點 */
+}
+
+.area-btn button {
+
+  padding: 5px 10px;
+  border-radius: 10px; /* 圓矩形 */
+  border:  1px solid #ffffff;
+  background: rgba(255, 255, 255, 0.55); /* 半透明主色 */
+  color: rgba(57, 57, 57, 0.758);
+  // font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  /* 立體感 */
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.city-section{
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  width: 50%;
+  height: 400px;
+  margin-top: 50px;
+}
+
+.city-title{
+  top: 0%;
+  left: 30%;
+
+  font-size: 18px;
+  text-align: center;
+  color: #ffffff;
+
+  background: rgba(255, 255, 255, 0.304);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  padding: 10px 10px;
+  margin-bottom: 40px;
+  border-radius: 13px 13px 0 0;
+  border: 1px solid #ffffff;
+  text-shadow: 2px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.city-btn{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.city-btn button {
+
+  padding: 10px 10px;
+  border-radius: 10px; /* 圓矩形 */
+  border:  1px solid #ffffff;
+  background: rgba(255, 255, 255, 0.55); /* 半透明主色 */
+  color: rgba(0, 0, 0, 0.758);
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  /* 立體感 */
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.city-btn button:hover {
+  transform: translateY(-2px); /* 浮起效果 */
+  background: rgba(32, 122, 171, 0.861); /* 顏色稍微加深 */
+  color: rgb(255, 255, 255);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25), 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.city-btn button:active {
+  transform: translateY(1px); /* 按下凹陷效果 */
+  box-shadow: 0 3px 4px rgba(0,0,0,0.2), 0 1px 2px rgba(0,0,0,0.1);
+  background: rgba(116, 235, 213, 0.9); /* 顏色再加深一點 */
+}
+
+.weather-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #89f7fe, #66a6ff);
+  padding: 20px;
+  border-radius: 25px;
+  color: #fff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.weather-card h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.weather-desc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.weather-icon {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.detail {
+  background: rgba(255,255,255,0.2);
+  border-radius: 15px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+
+.element-btn {
+  margin: 0px auto 20px auto;
+  padding: 40px 20px;
+  max-width: 700px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+
+  background-color: #ffffff00;
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.10);
+
+  position: relative;
+}
+
+
+.element-wrapper {
+  position: relative; /* 讓內部絕對定位的標題可以依附這個容器 */
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+.element-title {
+  position: absolute;
+  top: 0;
+  left: 4%;
+
+  font-size: 14px;
+  color: #000000;
+
+  background-color: #ffffff75;
+  padding: 5px 10px;
+  border-radius: 0 0 10px 10px;
+  border: 1px solid #ffffff;
+  z-index: 1;
+}
+
+.element-btn button {
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.8);
+  color: #000000;
+
+  font-size: 13px;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.element-btn button:hover {
+  transform: translateY(-2px);
+  background: rgba(25, 117, 183, 0.717);
+  color: #ffffff;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+
+.element-btn button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.time-btn {
+  margin: 15px auto 25px;
+  padding: 10px 16px;
+  max-width: 760px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.time-btn button {
+  padding: 7px 12px;
+  border-radius: 15px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.9);
+  color: #1e3a5f;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.18s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.time-btn button:hover {
+  background: rgba(110, 198, 255, 0.95);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.time-btn button.active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.weather-details {
+  margin: 20px auto 0;
+  width: 90%;
+  max-width: 520px;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+
+  border-radius: 18px;
+  padding: 14px 18px;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2d3d;
+
+  padding: 10px 14px;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    to right,
+    rgba(4, 96, 158, 0.717),
+    rgba(255, 255, 255, 0.856)
+  );
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.detail span:last-child {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.weather-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+  grid-auto-rows: 150px;
+  gap: 20px;
+  margin-top: 10px;
+  padding-bottom: 100px;
+  justify-content: center;
+}
+
+.weather-cards > div {
+  position: relative;
+  display:flex;
+  transition: all 0.3s ease;
+  flex-direction: column;
+  justify-content: center; /* 垂直置中 */
+  align-items: center;     /* 水平置中 */
+
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+
+
+  background: rgba(12, 104, 141, 0.53);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+
+  padding: 15px 15px;
+  // border-radius: 15px;
+
+
+  transition: all 0.25s ease;
+
+}
+
+.weather-cards h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #ffffffd0;
+}
+
+.weather-cards p {
+  font-size: 35px;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  transform-origin: center; /* 設置放大基準點為中心 */
+  transition: all 0.3s ease;
+}
+
+.weather-cards > div:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.098);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+  border: 1px solid #a5a5a5cb;
+  text-shadow: 5px 6px 3px rgba(0,0,0,0.3);
+}
+
+.weather-cards > div:hover h4 {
+  color: transparent;  /* 或 rgba(255,255,255,0) */
+  font-size: 0;
+  margin-bottom: 0;
+  transition: all 0.3s ease;
+}
+
+/* hover 時數值放大置中 */
+.weather-cards > div:hover p {
+  transform:  scale(1.2); /* 放大比例自己調 */
+  font-weight: 900;
+  text-align: center;
+  color: #000000a1;
+  transition: all 0.3s ease;
+}
+// 顯示溫度
+.temperature-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+
+// 顯示露點溫度
+.dewPoint-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+
+
+// 顯示相對溼度
+.relativeHumidity-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+// 顯示體感溫度
+.apparentTemperature-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+// 顯示舒適度
+.comfortIndex-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+// 顯示風速
+.windSpeed-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+// 顯示風向
+.windDirection-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+// 顯示降雨機率
+.probabilityOfPrecipitation-card{
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 35px ;
+  border-bottom: none;
+  border: 1px solid #ffffff;
+}
+
+.date-selector {
+  display: flex;
+  gap: 20px;
+
+  /* 位置：螢幕中間偏左 */
+  position: relative;
+  left: -20%;              /* 微微往左 */
+  margin: 30px auto 40px;   /* 上下留空、水平置中 */
+
+  justify-content: center;
+  align-items: center;
+}
+
+.date-selector button {
+  min-width: 100px;
+  height: 40px;
+
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  color: #000000;
+  background: rgba(255, 255, 255, 0.28);
+
+  border: 1px solid #ffffff;
+  border-radius: 25px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 rgba(255,255,255,0.2);
+}
+
+.date-selector button:hover {
+  transform: translateY(-3px);
+  background: rgba(12, 55, 124, 0.55);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.date-selector button.selected {
+  background: rgba(255, 255, 255, 0.65);
+  color: #000000;
+  font-weight: 700;
+
+  box-shadow:
+    0 6px 14px rgba(0, 0, 0, 0.45),
+    inset 0 0 6px rgba(255, 255, 255, 0.5);
+
+  transform: translateY(-2px);
+}
+
+.date-selector button:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+.date-selector h5 {
+  font-size: 20px;            /* 文字大小 */
+  font-weight: 600;           /* 粗細 */
+  text-align: center;         /* 文字置中 */
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;             /* 白色文字 */
+  text-shadow: 2px 1px 4px rgba(0, 0, 0, 0.8);
+
+  background: rgba(255, 255, 255, 0);  /* 半透明背景 */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3); /* 投影 */
+  padding: 10px 15px;         /* 上下左右內距 */
+  margin-bottom: 0px;        /* 和下面按鈕的間距 */
+  border-radius:  12px;        /* 圓角 */
+  // border: 1px solid #00000084;  /* 白色邊框 */
+
+  width: fit-content;          /* 寬度自動符合內容 */
+  margin-left: 5%;           /* 水平置中 */
+  margin-right: 50px;          /* 水平置中 */
+}
+
+.hidden {
+  display: none;
+}
+
+
+.current-location {
+  margin: 50px 0 ;
+  text-align: center;         /* 文字水平置中 */
+  font-size: 22px;            /* 字體大小 */
+  font-weight: 600;           /* 字體粗細 */
+  color: #ffffff;             /* 白色文字，如果背景深色 */
+
+  right: 50%;
+  left: 50%;                  /* 水平置中 */
+
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  letter-spacing: 1.5px;
+  text-shadow: 2px 1px 4px rgba(0, 0, 0, 0.8);
+}
